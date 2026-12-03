@@ -1,51 +1,78 @@
-## 📟 Contact Information
-<p align="center">
-
-<a href="https://github.com/lbbergamo">
-  <img src="https://visitor-badge.glitch.me/badge?page_id=lbbergamo.visitor-badge" height="25"/>
-</a>
-
-<a href="https://github.com/lbbergamo">
-  <img src="https://img.shields.io/badge/-Github-000?style=flat-square&logo=Github&logoColor=white&link=https://github.com/lbbergamo" height="25"/>
-</a>
-
-<a href="https://www.linkedin.com/in/leandro-bergamo/">
-  <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/leandro-bergamo/" height="25"/>
-</a>
-
-<a href="https://github.com/lbbergamo">
-  <img src="https://img.shields.io/github/followers/lbbergamo?style=social" height="25"/>
-</a>
-
-</p>
-
-## 💻 Technologies & Tools
+<h1 align="center">Hi, I'm Leandro Bergamo 👋</h1>
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/php-%23777BB4.svg?&style=for-the-badge&logo=php&logoColor=white" height="25"/>
-<img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?&style=for-the-badge&logo=javascript&logoColor=black" height="25"/>
-<img src="https://img.shields.io/badge/typescript%20-%23007ACC.svg?&style=for-the-badge&logo=typescript&logoColor=white" height="25"/>
-<img src="https://img.shields.io/badge/node.js%20-%2343853D.svg?&style=for-the-badge&logo=node.js&logoColor=white" height="25"/>
-<img src="https://img.shields.io/badge/express.js%20-%23404d59.svg?&style=for-the-badge" height="25"/>
-<img src="https://img.shields.io/badge/bootstrap%20-%23563D7C.svg?&style=for-the-badge&logo=bootstrap&logoColor=white" height="25"/>
-<img src="https://img.shields.io/badge/postgres-%23316192.svg?&style=for-the-badge&logo=postgresql&logoColor=white" height="25"/>
-<img src="https://img.shields.io/badge/-npm-CB3837?style=flat-square&logo=npm" height="25"/>
-<img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github" height="25"/>
-<img src="https://img.shields.io/badge/c%23%20-%23239120.svg?&style=for-the-badge&logo=c-sharp&logoColor=white" height="25"/>
-<img src="https://img.shields.io/badge/mysql-%2300f.svg?&style=for-the-badge&logo=mysql&logoColor=white" height="25"/>
-<img src="https://img.shields.io/badge/heroku%20-%23430098.svg?&style=for-the-badge&logo=heroku&logoColor=white" height="25"/>
-<img src="https://img.shields.io/badge/css3%20-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white" height="25"/>
-<img src="https://img.shields.io/badge/html5%20-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white" height="25"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" height="25"/>
-<img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" height="25"/>
-<img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" height="25"/>
-
+  <strong>Senior Software Engineer</strong> · Brazil 🇧🇷<br/>
+  Backend development and distributed systems architecture.
 </p>
 
-## ⭐ GitHub Stats
+<p align="center">
+  <a href="https://www.linkedin.com/in/leandro-bergamo/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=lbbergamo&style=for-the-badge&label=PROFILE%20VIEWS" alt="Profile views" />
+</p>
 
-<p align = "center">
-  <img src = "https://github-readme-stats.vercel.app/api?username=lbbergamo&show_icons=true&theme=tokyonight&line_height=40&langs_count=8&count_private=true">
-  <img src = "https://github-readme-stats.vercel.app/api/top-langs/?username=lbbergamo&hide=css,java,html&theme=tokyonight&langs_count=8">
+---
+
+## 👨‍💻 About Me
+
+I'm a Software Engineer with 5+ years of experience building scalable, resilient and observable solutions for high-demand environments, applying solid software engineering practices.
+
+- ☕ Advanced experience with **Java, Kotlin and the Spring ecosystem** (Core, Boot, Cloud, Data and Batch) for microservices
+- ☁️ Cloud-first environments, especially **AWS** (Lambda, SQS, S3 and EC2), with **Docker, Kubernetes and Terraform**
+- 🤝 Technical leadership of squads, code review, architecture standards and support for the team's technical growth
+- 🎯 Focused on well-designed, maintainable and high-performance solutions aligned with business goals
+- 🐧 Arch Linux and homelab enthusiast, also experimenting with AI-powered tools for software engineering
+
+## 💻 Tech Stack
+
+**Languages & Frameworks**
+
+<img src="https://skillicons.dev/icons?i=java,kotlin,spring,ts,nodejs" alt="Java, Kotlin, Spring, TypeScript and Node.js" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,dynamodb" alt="PostgreSQL, MySQL, MongoDB, Redis and DynamoDB" />
+
+Also: MariaDB
+
+**Messaging**
+
+<img src="https://skillicons.dev/icons?i=kafka,rabbitmq" alt="Kafka and RabbitMQ" />
+
+Also: AWS SQS
+
+**Cloud & DevOps**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,githubactions,jenkins,linux,git" alt="AWS, Docker, Kubernetes, Terraform, GitHub Actions, Jenkins, Linux and Git" />
+
+Also: Docker Compose · CI/CD pipelines · Feature toggles · Semantic versioning
+
+**Observability**
+
+<img src="https://skillicons.dev/icons?i=grafana,prometheus" alt="Grafana and Prometheus" />
+
+Also: OpenTelemetry · Kibana · Datadog
+
+## 🏛️ Architecture & Quality
+
+| Area | Practices and tools |
+| :--- | :--- |
+| Architecture & Design | Microservices · DDD · Hexagonal Architecture · Clean Architecture · SOLID · Reactive Systems |
+| Testing | TDD · Unit, integration and contract tests · JUnit · Jest · Mocha |
+| API Documentation | Swagger / OpenAPI |
+
+## 🧰 Also Worked With
+
+<img src="https://skillicons.dev/icons?i=js,express,react,nextjs,tailwind,html,css,bootstrap,cs,php" alt="JavaScript, Express, React, Next.js, Tailwind CSS, HTML, CSS, Bootstrap, C# and PHP" />
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lbbergamo&theme=tokyonight" alt="GitHub statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lbbergamo&theme=tokyonight" alt="Repositories per language" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=lbbergamo&theme=tokyonight&locale=en" alt="GitHub contribution streak" />
 </p>
